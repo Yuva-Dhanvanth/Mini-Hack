@@ -1,0 +1,94 @@
+/* App.css */
+:root {
+  --primary-red: #0e7490;
+  --light-gray: #f8fafc;
+  --medium-gray: #cbd5e1;
+  --dark-gray: #0f172a;
+  --text-gray: #475569;
+}
+
+/* Global focus styles for inputs, selects, and textareas */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none !important; /* Remove default outline */
+  border-color: var(--primary-red) !important; /* Red border on focus */
+  box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.2) !important;
+}
+
+/* Ensure react-select control also follows focus style */
+.react-select-container .react-select__control--is-focused {
+  outline: none !important; /* Remove default outline */
+  border-color: var(--primary-red) !important; /* Red border on focus */
+  box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.2) !important;
+}
+
+select {
+  appearance: none;
+  background-color: #ffffff;
+  border: 1px solid var(--medium-gray);
+  border-radius: 0.5rem;
+  padding-right: 2.5rem;
+  background-image: linear-gradient(45deg, transparent 50%, #64748b 50%),
+    linear-gradient(135deg, #64748b 50%, transparent 50%);
+  background-position: calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 12px) calc(50% - 3px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:hover {
+  border-color: #94a3b8;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+#root {
+  max-width: none;
+  text-align: left;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
